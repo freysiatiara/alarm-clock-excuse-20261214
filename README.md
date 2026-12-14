@@ -1,4 +1,6 @@
-# Started Honest at 7:36
+# alarm-clock-excuse-20261214
+
+Started Honest at 7:36.
 
 Entry for [The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496) on make.fun.
 

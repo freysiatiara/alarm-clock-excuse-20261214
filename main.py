@@ -9,6 +9,7 @@ LINE = (
 def main():
     assert 1 <= len(LINE) <= 200
     assert "\n" not in LINE
+    assert all(ord(c) >= 32 and ord(c) != 127 for c in LINE), "control character in entry line"
     os.makedirs("/output", exist_ok=True)
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8") as f:
